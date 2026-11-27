@@ -1,0 +1,8 @@
+{
+  "name": "C++ Mastery",
+  "description": "University-level C++ Programming Fundamentals assessment, mock exam, and interactive learning platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
