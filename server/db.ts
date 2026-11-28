@@ -17,7 +17,11 @@ function openDatabase(): Database.Database {
       }
       const dbPath = path.join(dir, 'cpp_mastery.db');
       const instance = new Database(dbPath);
-      instance.pragma('journal_mode = WAL');
+      try {
+        instance.pragma('journal_mode = WAL');
+      } catch {
+        // Fallback cleanly to default journal mode on restricted filesystems
+      }
       instance.pragma('foreign_keys = ON');
       return instance;
     } catch (err) {
